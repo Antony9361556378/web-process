@@ -1,2 +1,2 @@
 
-console.log("Welcome")
+console.log("hi")
